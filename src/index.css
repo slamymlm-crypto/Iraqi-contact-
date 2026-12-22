@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    overflow: hidden;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Telegram-inspired subtle geometric chat wallpapers */
+.chat-wallpaper-classic {
+  background-color: #dbe6ee;
+  background-image:
+    radial-gradient(rgba(36, 129, 204, 0.08) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(79, 174, 78, 0.06) 1.5px, transparent 1.5px),
+    linear-gradient(135deg, #dceaf2 0%, #e4f0e8 50%, #d8e6f0 100%);
+  background-size: 40px 40px, 40px 40px, 100% 100%;
+  background-position: 0 0, 20px 20px, 0 0;
+}
+
+.dark .chat-wallpaper-classic {
+  background-color: #0e1621;
+  background-image:
+    radial-gradient(rgba(82, 136, 193, 0.09) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(118, 171, 224, 0.05) 1.5px, transparent 1.5px),
+    linear-gradient(135deg, #0c141f 0%, #101b27 50%, #0d1620 100%);
+  background-size: 40px 40px, 40px 40px, 100% 100%;
+  background-position: 0 0, 20px 20px, 0 0;
+}
+
+.chat-wallpaper-sage {
+  background-color: #dce9df;
+  background-image:
+    radial-gradient(rgba(52, 120, 86, 0.09) 1.5px, transparent 1.5px),
+    linear-gradient(145deg, #d7e7dc 0%, #e7f0e6 55%, #d5e5de 100%);
+  background-size: 34px 34px, 100% 100%;
+}
+
+.dark .chat-wallpaper-sage {
+  background-color: #0f1b19;
+  background-image:
+    radial-gradient(rgba(74, 158, 122, 0.09) 1.5px, transparent 1.5px),
+    linear-gradient(145deg, #0d1816 0%, #12211e 55%, #0c1614 100%);
+  background-size: 34px 34px, 100% 100%;
+}
+
+.chat-wallpaper-sand {
+  background-color: #ede6da;
+  background-image:
+    radial-gradient(rgba(138, 114, 76, 0.09) 1.5px, transparent 1.5px),
+    linear-gradient(145deg, #efe9de 0%, #f3efe7 55%, #e7dfd0 100%);
+  background-size: 36px 36px, 100% 100%;
+}
+
+.dark .chat-wallpaper-sand {
+  background-color: #171512;
+  background-image:
+    radial-gradient(rgba(182, 152, 106, 0.08) 1.5px, transparent 1.5px),
+    linear-gradient(145deg, #161411 0%, #1d1915 55%, #14120f 100%);
+  background-size: 36px 36px, 100% 100%;
+}
+
+.chat-wallpaper-minimal {
+  background-color: #eef2f5;
+  background-image: none;
+}
+
+.dark .chat-wallpaper-minimal {
+  background-color: #0f1722;
+  background-image: none;
+}
+
+/* Clean custom scrollbars */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(112, 132, 153, 0.28);
+  border-radius: 9999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(112, 132, 153, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

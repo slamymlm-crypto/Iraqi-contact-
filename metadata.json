@@ -1,0 +1,6 @@
+{
+  "name": "سحاب — تطبيق تواصل اجتماعي",
+  "description": "تطبيق تواصل اجتماعي عربي مستوحى من تيليجرام يدعم المحادثات الفردية والمجموعات ومشاركة روابط الدعوة والاستطلاعات ومحرر الطبقات والملصقات التفاعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
